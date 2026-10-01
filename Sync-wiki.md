@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/ no commit 87094758d07e282e663441dbe8cca905a33863d0 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/ no commit 11a336aabbbcf7fc4e178d5d6e704b15c1982c9c — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # Sincronização do wiki
 
