@@ -1,21 +1,21 @@
-<!-- Gerado a partir de docs/ no commit 11a336aabbbcf7fc4e178d5d6e704b15c1982c9c — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/README.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # Documentação
 
 Índice da documentação detalhada do jogo. A porta de entrada do projeto é o
-[`README.md`](../README.md) na raiz; aqui fica o detalhe por tema.
+[`README.md`](https://github.com/guiguetz/godot-simulator-game/blob/main/README.md) na raiz; aqui fica o detalhe por tema.
 
 O **wiki** do repositório é gerado automaticamente a partir desta pasta
-([ADR 003](adr/003-onde-vive-a-documentacao.md)) — edite sempre em `docs/`,
+([ADR 003](ADR-003-onde-vive-a-documentacao)) — edite sempre em `docs/`,
 nunca no wiki.
 
 ## Conteúdo
 
 | Documento | Assunto |
 |---|---|
-| [`github-projects.md`](github-projects.md) | Board, campos, labels, views e fluxo de trabalho |
-| [`sync-wiki.md`](sync-wiki.md) | Como o wiki é gerado a partir de `docs/` |
-| [`adr/`](adr/README.md) | Decisões de arquitetura (ADRs) |
+| [`github-projects.md`](Github-projects) | Board, campos, labels, views e fluxo de trabalho |
+| [`sync-wiki.md`](Sync-wiki) | Como o wiki é gerado a partir de `docs/` |
+| [`adr/`](ADR-Home) | Decisões de arquitetura (ADRs) |
 
 ## Onde fica cada coisa
 
@@ -27,4 +27,4 @@ nunca no wiki.
   GitHub Projects.
 
 > Regras de contribuição (bug → issue, funcionalidade → plano, implementação →
-> doc) estão no [`AGENTS.md`](../AGENTS.md) da raiz.
+> doc) estão no [`AGENTS.md`](https://github.com/guiguetz/godot-simulator-game/blob/main/AGENTS.md) da raiz.

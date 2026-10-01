@@ -1,10 +1,10 @@
-<!-- Gerado a partir de docs/ no commit 11a336aabbbcf7fc4e178d5d6e704b15c1982c9c — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/005-versionamento-de-save.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 005 — Versionamento do save
 
 - **Status:** Aceita
 - **Data:** 2026-10-01
-- **Contexto:** [`scripts/save_game.gd`](../../scripts/save_game.gd)
+- **Contexto:** [`scripts/save_game.gd`](https://github.com/guiguetz/godot-simulator-game/blob/main/scripts/save_game.gd)
 
 ## Contexto
 

@@ -1,10 +1,10 @@
-<!-- Gerado a partir de docs/ no commit 11a336aabbbcf7fc4e178d5d6e704b15c1982c9c — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/004-politica-de-testes.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 004 — Política de testes
 
 - **Status:** Aceita
 - **Data:** 2026-10-01
-- **Contexto:** [`plans/003-estrutura-de-testes-gdunit.md`](../../plans/003-estrutura-de-testes-gdunit.md), [`tools/smoke_test.gd`](../../tools/smoke_test.gd), [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml)
+- **Contexto:** [`plans/003-estrutura-de-testes-gdunit.md`](https://github.com/guiguetz/godot-simulator-game/blob/main/plans/003-estrutura-de-testes-gdunit.md), [`tools/smoke_test.gd`](https://github.com/guiguetz/godot-simulator-game/blob/main/tools/smoke_test.gd), [`.github/workflows/ci.yml`](https://github.com/guiguetz/godot-simulator-game/blob/main/.github/workflows/ci.yml)
 
 ## Contexto
 

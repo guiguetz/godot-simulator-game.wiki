@@ -1,22 +1,39 @@
-<!-- Gerado a partir de docs/ no commit 11a336aabbbcf7fc4e178d5d6e704b15c1982c9c — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/sync-wiki.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # Sincronização do wiki
 
-Conforme [ADR 003](adr/003-onde-vive-a-documentacao.md), o wiki é **sempre
+Conforme [ADR 003](ADR-003-onde-vive-a-documentacao), o wiki é **sempre
 gerado a partir de `docs/`** — nunca editado à mão.
 
 ## Como funciona
 
-O workflow [`sync-wiki.yml`](../.github/workflows/sync-wiki.yml) roda a cada
-push na `main` que altere `docs/**` e publica o conteúdo de `docs/` no
-repositório do wiki (`guiguetz/godot-simulator-game.wiki.git`):
+O workflow [`sync-wiki.yml`](https://github.com/guiguetz/godot-simulator-game/blob/main/.github/workflows/sync-wiki.yml) roda a cada
+push na `main` que altere `docs/**` (ou manualmente, via **Run workflow**) e
+publica o conteúdo de `docs/` no repositório do wiki
+(`guiguetz/godot-simulator-game.wiki.git`), usando
+[`tools/wiki_sync.py`](https://github.com/guiguetz/godot-simulator-game/blob/main/tools/wiki_sync.py):
 
 - cada `docs/<topico>.md` vira uma página `<Topico>.md` no wiki;
 - `docs/README.md` vira a página **Home**;
-- nomes de página: primeiras letras em maiúsculas e `_` como separador
-  (`github-projects.md` → `Github-projects.md`);
-- um rodapé identifica a origem ("Gerado a partir de `docs/` no commit X —
-  não editar aqui").
+- `docs/adr/README.md` vira **ADR-Home**; cada ADR vira **ADR-NNN-titulo**;
+- cada página recebe um cabeçalho com a origem e o commit
+  ("Gerado a partir de `docs/` no commit X — não editar aqui");
+- páginas do wiki sem origem em `docs/` são removidas no sync.
+
+## Reescrevendo links
+
+Links relativos do Markdown não resolvem no wiki (lá as páginas são planas e o
+repositório é outro). O `tools/wiki_sync.py` reescreve na publicação:
+
+| Link em `docs/` | No wiki |
+|---|---|
+| para outro arquivo dentro de `docs/` (ex.: `adr/003-...md`) | vira link de página (ex.: `ADR-003-...`) |
+| para algo fora de `docs/` (ex.: `../README.md`, `../../scripts/player.gd`) | URL absoluta `github.com/<repo>/blob/main/...` |
+| para um diretório (ex.: `../plans/`) | URL absoluta `.../tree/main/...` |
+| absolutos (`https://`, `mailto:`, `#ancora`) | inalterados |
+| relativo que escaparia do repositório | mantido como está + aviso no log |
+
+Assim o wiki fica navegável sem virar fonte de verdade.
 
 ## Requisitos
 
@@ -25,14 +42,16 @@ repositório do wiki (`guiguetz/godot-simulator-game.wiki.git`):
   consegue push no wiki, por isso o secret é necessário.
   Configure em: **Repo → Settings → Secrets and variables → Actions →
   New repository secret**.
+- O wiki precisa ter **ao menos uma página** criada pela interface antes do
+  primeiro sync: o GitHub só materializa o repositório `...wiki.git` depois
+  disso (do contrário o clone falha com "Repository not found").
 
-## Rodar manualmente
+## Rodar localmente
 
-Actions → **Sync wiki** → Run workflow (também disponível para testar sem
-mudar `docs/`).
+```bash
+# Gera as páginas em /tmp/wikigen a partir do docs/ atual
+python3 tools/wiki_sync.py . /tmp/wikigen \
+  --commit local --repo guiguetz/godot-simulator-game --branch main
+```
 
-## Notas
-
-- O wiki ganha páginas conforme `docs/` cresce; o plano de dividir o README
-  por sistema (`plans/004`) vai popular o wiki automaticamente.
-- Arquivos não-`.md` de `docs/` (se existirem) não são publicados.
+Útil para conferir nomes de página e links antes de subir.

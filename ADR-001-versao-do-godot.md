@@ -1,10 +1,10 @@
-<!-- Gerado a partir de docs/ no commit 11a336aabbbcf7fc4e178d5d6e704b15c1982c9c — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/001-versao-do-godot.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 001 — Versão canônica do Godot
 
 - **Status:** Aceita
 - **Data:** 2026-10-01
-- **Contexto:** [`project.godot`](../../project.godot), [`.github/workflows/ci.yml`](../../.github/workflows/ci.yml), [`README.md`](../../README.md)
+- **Contexto:** [`project.godot`](https://github.com/guiguetz/godot-simulator-game/blob/main/project.godot), [`.github/workflows/ci.yml`](https://github.com/guiguetz/godot-simulator-game/blob/main/.github/workflows/ci.yml), [`README.md`](https://github.com/guiguetz/godot-simulator-game/blob/main/README.md)
 
 ## Contexto
 

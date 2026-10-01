@@ -1,10 +1,10 @@
-<!-- Gerado a partir de docs/ no commit 11a336aabbbcf7fc4e178d5d6e704b15c1982c9c — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/006-addons-de-dev.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 006 — Addons de dev: gdUnit4 e godot_ai
 
 - **Status:** Aceita
 - **Data:** 2026-10-01
-- **Contexto:** [`addons/`](../../addons/), [`project.godot`](../../project.godot), [`plans/003-estrutura-de-testes-gdunit.md`](../../plans/003-estrutura-de-testes-gdunit.md)
+- **Contexto:** [`addons/`](https://github.com/guiguetz/godot-simulator-game/tree/main/addons), [`project.godot`](https://github.com/guiguetz/godot-simulator-game/blob/main/project.godot), [`plans/003-estrutura-de-testes-gdunit.md`](https://github.com/guiguetz/godot-simulator-game/blob/main/plans/003-estrutura-de-testes-gdunit.md)
 
 ## Contexto
 

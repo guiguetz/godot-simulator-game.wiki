@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/ no commit 11a336aabbbcf7fc4e178d5d6e704b15c1982c9c — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/github-projects.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # GitHub Projects — gestão do jogo
 
@@ -9,7 +9,7 @@ O desenvolvimento do jogo é gerenciado no GitHub Projects v2:
 
 O board é a visão única de **bugs**, **features** e **roadmap**. Issues de bug
 e melhorias vivem no GitHub Issues; os planos detalhados continuam em
-[`plans/`](../plans/README.md) e cada plano tem uma issue correspondente.
+[`plans/`](https://github.com/guiguetz/godot-simulator-game/blob/main/plans/README.md) e cada plano tem uma issue correspondente.
 
 ## Campos customizados
 
@@ -110,5 +110,6 @@ gh project item-edit --id <ITEM_ID> \
 Bugs #1/#2/#3 foram corrigidos e fechados (z-order do mundo) → `Done`.
 O bug #4 (caixa de andabilidade) segue em `Backlog`.
 Os planos 001–003 estão como issues #5–#7:
-[#5](../../issues/5) `Backlog`, [#6](../../issues/6) `Backlog`,
-[#7](../../issues/7) `Ready`.
+[#5](https://github.com/guiguetz/godot-simulator-game/issues/5) `Backlog`,
+[#6](https://github.com/guiguetz/godot-simulator-game/issues/6) `Backlog`,
+[#7](https://github.com/guiguetz/godot-simulator-game/issues/7) `Ready`.

@@ -1,10 +1,10 @@
-<!-- Gerado a partir de docs/ no commit 11a336aabbbcf7fc4e178d5d6e704b15c1982c9c — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/002-gestao-no-github.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 002 — Gestão no GitHub Issues + Projects
 
 - **Status:** Aceita
 - **Data:** 2026-10-01
-- **Contexto:** [`docs/github-projects.md`](../github-projects.md), [`plans/README.md`](../../plans/README.md), commit `e226974` (removido `issues/`)
+- **Contexto:** [`docs/github-projects.md`](Github-projects), [`plans/README.md`](https://github.com/guiguetz/godot-simulator-game/blob/main/plans/README.md), commit `e226974` (removido `issues/`)
 
 ## Contexto
 

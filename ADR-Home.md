@@ -1,11 +1,11 @@
-<!-- Gerado a partir de docs/ no commit 11a336aabbbcf7fc4e178d5d6e704b15c1982c9c — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/README.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADRs — decisões de arquitetura
 
 Registro das **decisões** do projeto: por que escolhemos assim, quais
 alternativas foram descartadas e o que fica em aberto.
 
-> Um **plano** ([`plans/`](../../plans/README.md)) descreve *trabalho futuro*.
+> Um **plano** ([`plans/`](https://github.com/guiguetz/godot-simulator-game/blob/main/plans/README.md)) descreve *trabalho futuro*.
 > Um **ADR** descreve uma *decisão tomada* — normalmente continua válido
 > mesmo depois que o código muda, e só é substituído por outro ADR.
 
@@ -28,7 +28,7 @@ livre, nunca reutilizado). Status seguem `Proposta → Aceita → Substituída`.
 ```markdown
 # ADR NNN — Título curto
 
-- **Status:** Proposta | Aceita | Substituída por [ADR NNN](NNN-*.md)
+- **Status:** Proposta | Aceita | Substituída por [ADR NNN](ADR-NNN-*)
 - **Data:** AAAA-MM-DD
 - **Contexto:** links para planos/issues relacionados (ou "—")
 
@@ -52,9 +52,9 @@ O que foi decidido, no imperativo ("Usamos X", "Documentação vive em Y").
 
 | ADR | Título | Status |
 |---|---|---|
-| [001](001-versao-do-godot.md) | Versão canônica do Godot | Aceita |
-| [002](002-gestao-no-github.md) | Gestão no GitHub Issues + Projects | Aceita |
-| [003](003-onde-vive-a-documentacao.md) | Onde vive cada documentação | Aceita |
-| [004](004-politica-de-testes.md) | Política de testes | Aceita |
-| [005](005-versionamento-de-save.md) | Versionamento do save | Aceita |
-| [006](006-addons-de-dev.md) | Addons de dev (gdUnit4, godot_ai) | Aceita |
+| [001](ADR-001-versao-do-godot) | Versão canônica do Godot | Aceita |
+| [002](ADR-002-gestao-no-github) | Gestão no GitHub Issues + Projects | Aceita |
+| [003](ADR-003-onde-vive-a-documentacao) | Onde vive cada documentação | Aceita |
+| [004](ADR-004-politica-de-testes) | Política de testes | Aceita |
+| [005](ADR-005-versionamento-de-save) | Versionamento do save | Aceita |
+| [006](ADR-006-addons-de-dev) | Addons de dev (gdUnit4, godot_ai) | Aceita |

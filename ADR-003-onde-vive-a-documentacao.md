@@ -1,10 +1,10 @@
-<!-- Gerado a partir de docs/ no commit 11a336aabbbcf7fc4e178d5d6e704b15c1982c9c — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/003-onde-vive-a-documentacao.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 003 — Onde vive cada documentação
 
 - **Status:** Aceita
 - **Data:** 2026-10-01
-- **Contexto:** [`README.md`](../../README.md), [`docs/`](../), [`plans/`](../../plans/README.md)
+- **Contexto:** [`README.md`](https://github.com/guiguetz/godot-simulator-game/blob/main/README.md), [`docs/`](https://github.com/guiguetz/godot-simulator-game/tree/main/docs), [`plans/`](https://github.com/guiguetz/godot-simulator-game/blob/main/plans/README.md)
 
 ## Contexto
 
