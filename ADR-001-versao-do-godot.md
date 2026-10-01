@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/adr/001-versao-do-godot.md no commit c402d2e973efbdba2e643c90777494f106fa9c9b — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/001-versao-do-godot.md no commit 6446e4e055086952ac7769cdf9b23911b0cd753e — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 001 — Versão canônica do Godot
 

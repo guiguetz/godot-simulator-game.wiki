@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/adr/README.md no commit c402d2e973efbdba2e643c90777494f106fa9c9b — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/README.md no commit 6446e4e055086952ac7769cdf9b23911b0cd753e — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADRs — decisões de arquitetura
 
@@ -58,3 +58,4 @@ O que foi decidido, no imperativo ("Usamos X", "Documentação vive em Y").
 | [004](ADR-004-politica-de-testes) | Política de testes | Aceita |
 | [005](ADR-005-versionamento-de-save) | Versionamento do save | Aceita |
 | [006](ADR-006-addons-de-dev) | Addons de dev (gdUnit4, godot_ai) | Aceita |
+| [007](ADR-007-checkup-como-guarda-corpo) | Checkup de consistência como guarda-corpo | Aceita |
