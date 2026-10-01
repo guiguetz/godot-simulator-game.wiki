@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/github-projects.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/github-projects.md no commit c1769d8ac4ecb15baa8b77ed8522e32f31fc8223 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # GitHub Projects — gestão do jogo
 
@@ -40,6 +40,41 @@ type:tech-debt  area:tests      priority:p3     effort:G
 Labels genéricas herdadas do GitHub (`bug`, `enhancement`, `good first issue`)
 continuam válidas e podem ser combinadas.
 
+### Tabela completa de labels convencionais
+
+Toda label com prefixo `type:`, `area:`, `priority:` ou `effort:` deve estar
+catalogada aqui — o checkup valida essa correspondência.
+
+| Label | Descrição |
+|---|---|
+| `type:feature` | Nova funcionalidade / melhoria de jogo |
+| `type:bug` | Defeito ou regressão |
+| `type:tech-debt` | Refatoração, arquitetura, qualidade interna |
+| `type:art` | Arte, sprites, tiles, animações |
+| `type:design` | Design de jogo, balanceamento, UX |
+| `type:docs` | Documentação |
+| `type:tooling` | Scripts, CI, ferramentas de dev |
+| `area:world` | Mundo, terreno, dual grid, colisão |
+| `area:player` | Player, movimento, ferramentas |
+| `area:farming` | Plantações, crescimento, colheita |
+| `area:machines` | Aspersor, espantalho, pescador |
+| `area:fishing` | Minigame de pesca |
+| `area:inventory-shop` | Inventário, hotbar, loja, moedas |
+| `area:audio` | SFX, música, chuva |
+| `area:save-load` | Persistência e save/load |
+| `area:ui` | HUD, menus, pausa, debug |
+| `area:npcs` | Criaturas e NPCs |
+| `area:tests` | Testes automatizados e smoke test |
+| `area:weather` | Clima, dia/noite, relógio |
+| `area:tooling` | Scripts, CI, ferramentas de dev |
+| `priority:p0` | Urgente / bloqueia jogo (campo `P0 - Critical`) |
+| `priority:p1` | Alta prioridade (campo `P1 - High`) |
+| `priority:p2` | Média prioridade (campo `P2 - Medium`) |
+| `priority:p3` | Baixa prioridade (campo `P3 - Low`) |
+| `effort:P` | Esforço P (horas) |
+| `effort:M` | Esforço M (dias) |
+| `effort:G` | Esforço G (semana+) |
+
 ## Views
 
 | View | Layout | Filtro |
@@ -73,11 +108,17 @@ Regras do projeto:
   issue `[Plano NNN] ...` que linka o arquivo. O plano é a fonte de detalhe.
 - Ao concluir, a issue é fechada; o aprendizado relevante sobe para o
   `README.md` ou para o próprio plano (marcado como **Concluído**).
+- **Rastreabilidade:** o PR referencia a issue com `Fixes #N` no corpo; o
+  commit traz o sufixo `(#N)`. Ao abrir o PR, mova o item do board para
+  **In Review**; o merge (ou o fechamento da issue) leva a **Done** pelo
+  workflow embutido.
 
 ## Automações
 
 Os *workflows* embutidos são configurados uma vez em
-**Project → ⋯ → Settings → Workflows** (a API não os expõe). Estado atual:
+**Project → ⋯ → Settings → Workflows**. A API **lê** o estado via GraphQL
+(`ProjectV2.workflows`) e **deleta** (`deleteProjectV2Workflow`), mas
+**não ativa/configura** — isso é só no UI. Estado atual:
 
 | Workflow | Estado | Efeito |
 |---|---|---|
@@ -87,7 +128,7 @@ Os *workflows* embutidos são configurados uma vez em
 | Pull request merged | ✅ ativo | PR mesclado → `Status = Done` |
 | Auto-close issue | ⬜ inativo | — |
 | Item added to project | ⬜ inativo | — |
-| Pull request linked to issue | ⬜ inativo | — |
+| Pull request linked to issue | ✅ ativo | PR vinculado à issue (`Fixes #N`) → `Status = In Review` |
 
 ## Adicionar/editar itens pela CLI
 
@@ -105,11 +146,21 @@ gh project item-edit --id <ITEM_ID> \
   --field-id <FIELD_ID> --single-select-option-id <OPTION_ID>
 ```
 
-## Estado atual do board
+> Atalho: a skill `issue` (`.agents/skills/issue/`) cria a issue já com
+> labels convencionais e campos do board resolvidos em runtime
+> (`python3 .agents/skills/issue/scripts/new_issue.py --help`).
 
-Bugs #1/#2/#3 foram corrigidos e fechados (z-order do mundo) → `Done`.
-O bug #4 (caixa de andabilidade) segue em `Backlog`.
-Os planos 001–003 estão como issues #5–#7:
-[#5](https://github.com/guiguetz/godot-simulator-game/issues/5) `Backlog`,
-[#6](https://github.com/guiguetz/godot-simulator-game/issues/6) `Backlog`,
-[#7](https://github.com/guiguetz/godot-simulator-game/issues/7) `Ready`.
+## Criação de issues
+
+Use a skill `issue` no pi (`/skill:issue`) ou o script direto. Exemplo:
+
+```bash
+python3 .agents/skills/issue/scripts/new_issue.py \
+  --title "Caixa de andabilidade maior que o tile" \
+  --tipo Bug --area Player --priority "P2 - Medium" --effort "P (horas)" \
+  --body-file /tmp/bug.md
+```
+
+O script cria a issue, adiciona ao board e preenche `Tipo`, `Area`,
+`Priority`, `Effort` e `Status` — sem ids hardcoded (consulta
+`gh project field-list`). `--dry-run` mostra o que seria feito.

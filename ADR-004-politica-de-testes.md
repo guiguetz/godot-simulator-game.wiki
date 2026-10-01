@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/adr/004-politica-de-testes.md no commit 15472a614aa6830bce3b052535d3e68738932398 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/004-politica-de-testes.md no commit c1769d8ac4ecb15baa8b77ed8522e32f31fc8223 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 004 — Política de testes
 
