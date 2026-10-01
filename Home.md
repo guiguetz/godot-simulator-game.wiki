@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/README.md no commit c1769d8ac4ecb15baa8b77ed8522e32f31fc8223 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/README.md no commit f16990b9a786fdbb6ceffacef87523ecd5fae747 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # Documentação
 
@@ -14,6 +14,7 @@ nunca no wiki.
 | Documento | Assunto |
 |---|---|
 | [`github-projects.md`](Github-projects) | Board, campos, labels, views e fluxo de trabalho |
+| [`checkup.md`](Checkup) | Checkup de consistência (planos, issues, board, labels) |
 | [`sync-wiki.md`](Sync-wiki) | Como o wiki é gerado a partir de `docs/` |
 | [`adr/`](ADR-Home) | Decisões de arquitetura (ADRs) |
 
