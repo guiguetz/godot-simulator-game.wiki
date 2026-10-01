@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/adr/007-checkup-como-guarda-corpo.md no commit 380cec5457751d2d6d38ae3705754be06f0a7df8 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/007-checkup-como-guarda-corpo.md no commit 120f605e89f5378bd19274a2ba4fd8f02565cf61 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 007 — Checkup de consistência como guarda-corpo
 
