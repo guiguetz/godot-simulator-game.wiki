@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/checkup.md no commit dec25a324deb56a7f6076bd295de4c26c59e4759 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/checkup.md no commit 380cec5457751d2d6d38ae3705754be06f0a7df8 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # Checkup de consistência
 
@@ -28,6 +28,7 @@ python3 .agents/skills/checkup/scripts/checkup.py --no-board # pula o GitHub Pro
 | `docs-↔-índice` | Todo doc em `docs/` está no índice e os links do índice não estão mortos |
 | `adr-↔-índice` | Todo ADR está no índice de `docs/adr/README.md`, e vice-versa |
 | `adr-conteudo` | ADRs têm as seções obrigatórias (Status, Data, Contexto, Decisão, Consequências, Alternativas) |
+| `git-branch` | Quando em branch de trabalho, o nome segue `<tipo>/<N>-slug` |
 | `labels-do-repo` / `labels-de-template` | Labels usadas nos templates existem no repo |
 | `labels-documentadas` | Toda label convencional do repo está em `docs/github-projects.md` |
 | `labels-catalogadas` | Toda label catalogada na doc existe no repo |

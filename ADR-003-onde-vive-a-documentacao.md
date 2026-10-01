@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/adr/003-onde-vive-a-documentacao.md no commit dec25a324deb56a7f6076bd295de4c26c59e4759 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/003-onde-vive-a-documentacao.md no commit 380cec5457751d2d6d38ae3705754be06f0a7df8 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 003 — Onde vive cada documentação
 

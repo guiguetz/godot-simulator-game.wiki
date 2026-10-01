@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/github-projects.md no commit dec25a324deb56a7f6076bd295de4c26c59e4759 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/github-projects.md no commit 380cec5457751d2d6d38ae3705754be06f0a7df8 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # GitHub Projects — gestão do jogo
 
