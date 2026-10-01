@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/adr/005-versionamento-de-save.md no commit fd986775759faf10414ae9af511306948c19c3b0 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/005-versionamento-de-save.md no commit dec25a324deb56a7f6076bd295de4c26c59e4759 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 005 — Versionamento do save
 
