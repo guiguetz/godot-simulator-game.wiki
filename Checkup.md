@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/checkup.md no commit 045b55ba67af9f419f786518ebb4e55714a2f44b — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/checkup.md no commit fd986775759faf10414ae9af511306948c19c3b0 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # Checkup de consistência
 
@@ -87,7 +87,6 @@ cada push/PR na `main`, **sem** o filtro de `docs/**` (ao contrário do
   habilitar: crie o PAT e adicione como **Settings → Secrets and variables →
   Actions → New repository secret** (`PROJECTS_TOKEN`).
 
-> O `gh` exige o escopo `read:org` para resolver o dono do board pelo login.
-> Sem ele, o checkup resolve a identidade autenticada (`gh api user`) e usa
-> `--owner @me` quando o login é o próprio dono — por isso `project +
-> public_repo` bastam.
+> As checagens de board usam **GraphQL** (escopo `project`), não o `gh project`
+> — que no gh 2.101 exige `read:org`/`read:discussion` até para leitura. Por
+> isso os escopos `project + public_repo` bastam.
