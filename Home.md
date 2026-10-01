@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/README.md no commit 1356a49d362719a8c421c211897bb115f84c76df — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/README.md no commit 7a7fafc7332dfe527ed844d606c46588d44527e0 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # Documentação
 
@@ -13,10 +13,19 @@ nunca no wiki.
 
 | Documento | Assunto |
 |---|---|
+| [`world.md`](World) | Terreno, `walkable`/`tillable` e aração |
+| [`player.md`](Player) | Movimento, colisão de pés e skins |
+| [`farming.md`](Farming) | Aração, plantio, crescimento e colheita |
+| [`machines.md`](Machines) | Aspersor, espantalho e pescador |
+| [`fishing.md`](Fishing) | Minigame de pesca e peixes |
+| [`inventory-shop.md`](Inventory-shop) | Inventário, hotbar, HUD e loja |
+| [`time-weather.md`](Time-weather) | Relógio, dia/noite e clima |
+| [`save-load.md`](Save-load) | Save/load do mundo e preferências |
+| [`audio.md`](Audio) | SFX, música e chuva |
+| [`npcs.md`](Npcs) | Criaturas e NPCs ambientais |
+| [`decor.md`](Decor) | Modo decoração, casa e cenário |
 | [`github-projects.md`](Github-projects) | Board, campos, labels, views e fluxo de trabalho |
 | [`workflow.md`](Workflow) | Fluxos do dia a dia: assumir issue, criar novo, automações |
-| [`player.md`](Player) | Movimento do personagem e caixa de andabilidade |
-| [`world.md`](World) | Terreno, `walkable`/`tillable` e aração com a enxada |
 | [`checkup.md`](Checkup) | Checkup de consistência (planos, issues, board, labels) |
 | [`sync-wiki.md`](Sync-wiki) | Como o wiki é gerado a partir de `docs/` |
 | [`adr/`](ADR-Home) | Decisões de arquitetura (ADRs) |
