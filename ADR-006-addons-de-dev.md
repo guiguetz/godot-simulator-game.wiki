@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/adr/006-addons-de-dev.md no commit 7a7fafc7332dfe527ed844d606c46588d44527e0 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/006-addons-de-dev.md no commit a12e79398c86d4971083efe8478bf40f6bf0bb60 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 006 — Addons de dev: gdUnit4 e godot_ai
 
