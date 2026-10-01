@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/adr/002-gestao-no-github.md no commit 877bad23985ed67d8946f59ff20a3a32632c91a3 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/adr/002-gestao-no-github.md no commit 2a3eeb6150efcda2a4601c9fbc31f9806935bdb4 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # ADR 002 — Gestão no GitHub Issues + Projects
 
