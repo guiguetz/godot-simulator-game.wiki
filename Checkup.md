@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/checkup.md no commit be245edaad12da853eeb1b0c6bf63986c31253d5 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/checkup.md no commit 877bad23985ed67d8946f59ff20a3a32632c91a3 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # Checkup de consistência
 
@@ -40,8 +40,10 @@ python3 .agents/skills/checkup/scripts/checkup.py --no-board # pula o GitHub Pro
 | `smoke-test` | Roda o smoke test headless do Godot |
 
 Níveis: `OK` (consistente), `WARN` (provável problema), `FAIL` (violação de
-regra — corrija), `SKIP` (não executado). O exit code é 1 se houver FAIL, o que
-permite usar o script em CI ou em hooks.
+regra — corrija), `SKIP` (não executado) — **inclusive falha transitória da API**
+(rate limit/rede): ela vira `SKIP`, não `FAIL`, e as verificações dependentes
+também são puladas, evitando cascata de falsos positivos. O exit code é 1 se
+houver FAIL, o que permite usar o script em CI ou em hooks.
 
 ## Fluxo recomendado
 
