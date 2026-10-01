@@ -1,1 +1,1 @@
-Welcome to the godot-simulator-game wiki!
+docs/README.md ausente
