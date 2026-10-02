@@ -1,4 +1,4 @@
-<!-- Gerado a partir de docs/save-load.md no commit a12e79398c86d4971083efe8478bf40f6bf0bb60 — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
+<!-- Gerado a partir de docs/save-load.md no commit c53093990c8044fbc183ccd1fd2fea5cdd45581d — não editar aqui; edite em docs/ e deixe o workflow publicar. -->
 
 # Save / Load
 
@@ -37,9 +37,10 @@ API: `has_save()`, `save_game()`, `load_game()`, `delete_save()`.
 - `machines`: `Machine.to_dict()` (célula, tipo);
 - `decor`: células + índice em `GameData.DECOR`.
 
-No load, `from_dict` limpa as entidades, repinta o terreno e reconstrói o dual
-grid e a andabilidade (`_refresh_from_paint`); NPCs são ambientais e **não**
-são serializados (renascem).
+No load, `from_dict` limpa as entidades e as três camadas `TileMapDual`, repinta
+cada tipo pela API do mundo e reconstrói a andabilidade. O addon recalcula as
+transições a partir das células lógicas; NPCs são ambientais e **não** são
+serializados (renascem).
 
 ## Preferências (`GameSettings`)
 
